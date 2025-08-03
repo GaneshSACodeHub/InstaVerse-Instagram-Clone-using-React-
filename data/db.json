@@ -1,0 +1,276 @@
+{
+    "posts": 
+    [
+{
+    "id": 1,
+    "user": 
+    {
+      "id": 101,
+      "username": "john_doe",
+      "profile_pic": "src/assets/kohli-profile.jpg"
+    },
+
+    "image": "src/assets/men2-profile.jpg",
+    "caption": "Beautiful sunset 🌅 #Nature",
+    "likes": 120,
+    "comments":
+     [
+
+      {
+        "user": "alice_wonder",
+        "comment": "Wow! Amazing shot! 📷"
+      },
+      {
+        "user": "mark_92",
+        "comment": "Where is this place?"
+      }
+
+    ],
+
+    "timestamp": "2025-02-11T14:30:00Z"
+  },
+
+
+  {
+    "id": 2,
+    "user": 
+    {
+      "id": 102,
+      "username": "emma_travelgram",
+      "profile_pic": "src/assets/kohli-profile.jpg"
+    },
+    "image": "src/assets/women3-profile.jpg",
+    "caption": "Relaxing vibes by the ocean 🌊☀️ #BeachLife",
+    "likes": 200,
+    "comments":
+     [
+
+      {
+        "user": "travel_guy88",
+        "comment": "Dream destination!"
+      },
+      {
+        "user": "jane_doe",
+        "comment": "This looks like heaven 😍"
+      }
+
+    ],
+    "timestamp": "2025-07-24T10:15:00Z"
+  },
+
+
+
+  {
+  "id": 3,
+  "user": 
+  {
+    "id": 103,
+    "username": "foodie_lover",
+    "profile_pic": "src/assets/kohli-profile.jpg"
+  },
+  "image": "src/assets/women-profile.jpg",
+  "caption": "Nothing beats homemade pasta 🍝 #Foodie",
+  "likes": 342,
+  "comments": [
+    {
+      "user": "chef_mario",
+      "comment": "Looks delicious! 👨‍🍳"
+    },
+    {
+      "user": "tina_22",
+      "comment": "Recipe please?"
+    }
+  ],
+  "timestamp": "2025-07-20T18:45:00Z"
+},
+
+
+
+{
+  "id": 4,
+  "user":
+   {
+    "id": 104,
+    "username": "tech_guru",
+    "profile_pic": "src/assets/vijay-profile.jpg"
+  },
+  "image": "src/assets/women3-profile.jpg",
+  "caption": "Late night coding vibes 💻🔥 #DeveloperLife",
+  "likes": 510,
+  "comments": [
+    {
+      "user": "codewithme",
+      "comment": "Clean setup! 🔥"
+    },
+    {
+      "user": "alice_wonder",
+      "comment": "Goals!! 😍"
+    }
+  ],
+  "timestamp": "2025-07-19T23:10:00Z"
+},
+
+
+{
+  "id": 5,
+  "user": {
+    "id": 105,
+    "username": "fitness_freak",
+    "profile_pic": "src/assets/vijay-profile.jpg"
+  },
+  "image": "src/assets/women-profile.jpg",
+  "caption": "Early morning run 🏃‍♂️💨 #StayFit",
+  "likes": 298,
+  "comments": [
+    {
+      "user": "gym_buddy",
+      "comment": "You're an inspiration! 💪"
+    },
+    {
+      "user": "mark_92",
+      "comment": "Let’s go together next time!"
+    }
+  ],
+  "timestamp": "2025-07-18T06:30:00Z"
+},
+
+
+{
+  "id": 6,
+  "user": {
+    "id": 106,
+    "username": "pet_palace",
+    "profile_pic": "src/assets/vijay-profile.jpg"
+  },
+  "image": "src/assets/men2-profile.jpg",
+  "caption": "Meet Bella 🐶 She’s 3 months old! #PuppyLove",
+  "likes": 845,
+  "comments": [
+    {
+      "user": "animal_lover",
+      "comment": "So adorable! 😍"
+    },
+    {
+      "user": "jane_doe",
+      "comment": "I want one too!"
+    }
+  ],
+  "timestamp": "2025-07-15T14:05:00Z"
+}
+
+    ],
+
+    "profile": {
+      "id": 101,
+      "username": "sag.music_",
+      "profile_pic": "src/assets/kohli-profile.jpg"
+    },
+
+    "suggestions":[
+    {
+        "id": 104,
+        "username": "_.ameen15._",
+        "profile_pic": "src/assets/vijay-profile.jpg"
+    },
+
+    {
+      "id": 101,
+      "username": "me.r.i_jaan",
+      "profile_pic": "src/assets/kohli-profile.jpg"
+    }, 
+
+    {
+      "id": 102,
+      "username": "praveen.vd",
+      "profile_pic": "src/assets/kohli-profile.jpg"
+    },
+
+    {
+      "id": 105,
+      "username": "fitness_freak",
+      "profile_pic": "src/assets/vijay-profile.jpg"
+    },
+
+    {
+      "id": 106,
+      "username": "Kiss_.ore07",
+      "profile_pic": "src/assets/vijay-profile.jpg"
+    }
+  ],
+
+  "story": 
+    [
+{
+    "id": 1,
+    "user": 
+    {
+      "id": 101,
+      "username": "john_doe",
+      "profile_pic": "src/assets/kohli-profile.jpg"
+    },
+
+    "image": "/Public/story-1.jpg"
+  },
+
+
+  {
+    "id": 2,
+    "user": 
+    {
+      "id": 102,
+      "username": "emma_travelgram",
+      "profile_pic": "src/assets/kohli-profile.jpg"
+    },
+    "image": "/Public/story-2.jpg"
+  },
+
+
+
+  {
+  "id": 3,
+  "user": 
+  {
+    "id": 103,
+    "username": "foodie_lover",
+    "profile_pic": "src/assets/kohli-profile.jpg"
+  },
+  "image": "/Public/story-3.jpg"
+},
+
+
+
+{
+  "id": 4,
+  "user":
+   {
+    "id": 104,
+    "username": "tech_guru",
+    "profile_pic": "src/assets/vijay-profile.jpg"
+  },
+  "image": "/Public/story-4.jpg"
+},
+
+
+{
+  "id": 5,
+  "user": {
+    "id": 105,
+    "username": "fitness_freak",
+    "profile_pic": "src/assets/vijay-profile.jpg"
+  },
+  "image": "/Public/story-2.jpg"
+},
+
+
+{
+  "id": 6,
+  "user": {
+    "id": 106,
+    "username": "pet_palace",
+    "profile_pic": "src/assets/vijay-profile.jpg"
+  },
+  "image": "/Public/story-1.jpg"
+}
+
+    ]
+}
